@@ -3,7 +3,7 @@ _SoundField_ is an Eventbrite clone built on React/Redux that allows users to ho
 
 ## MVP List
 
-## Database Schema
+## [Database Schema](https://github.com/huang-alvin/SoundField/wiki/Database-Schema)
 PostgreSQL database schema
 
 ## API Routes

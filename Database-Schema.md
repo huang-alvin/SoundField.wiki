@@ -65,7 +65,7 @@
 |eventId | integer | not null
 
 * A bookmark **belongsTo** a user
-* A bookmark **hasMany** events
+* A bookmark **hasOne** event
 
 ## Categories
 | column name | Data Type   | constraints

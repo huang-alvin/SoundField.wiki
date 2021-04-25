@@ -1,4 +1,4 @@
-![db schema](https://gyazo.com/66ad8247195a272edb397760d24d2486)
+![db schema](https://i.gyazo.com/2bae015e4ff6074f6f6467855423e3c9.png)
 # Database Schema
 
 ## Users

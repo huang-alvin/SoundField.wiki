@@ -1,4 +1,4 @@
-![db schema](https://i.gyazo.com/2bae015e4ff6074f6f6467855423e3c9.png)
+![db schema](https://i.gyazo.com/c631f04316fee85e36cf13aa9c27c48c.png)
 # Database Schema
 
 ## Users
@@ -11,21 +11,13 @@
 |Date of Birth| Date        | not null
 |hashedPassword|string binary|not null
 |avatar       | string(360) |
+|username|   string(50)  | 
+|description| text | 
 
 * A user **hasMany** bookmarks
 * A user **hasMany** tickets
 * A user **hasOne** host
-
-## Hosts
-| column name | Data Type   | constraints
-| ----------- | ----------- |------------
-|int          | integer     | not null, Primary Key
-|userId       | integer     | not null
-|description  | text        | 
-|username     | varchar     |
-
-* A host **hasMany** events
-* A host **belongsTo** a user
+* A user **hasMany** events
 
 ## Events
 | column name | Data Type   | constraints
@@ -43,7 +35,7 @@
 |age limit | integer | not null
 * An event **belongsTo** a host
 * An event **hasMany** tickets
-* An event **belongsTo** a host
+* An event **belongsTo** a user
 * An event **belongsTo** a category
 * An event **belongsTo** a bookmark
 

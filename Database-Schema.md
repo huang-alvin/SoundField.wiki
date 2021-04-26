@@ -6,8 +6,8 @@
 | ----------- | ----------- |------------
 |     id      |    integer  |  not null, Primary Key
 |      email  |   string(50)| not null , unique
-| firstName   | string(50)  | not null
-| lastName    | string(50)  | not null
+| firstName   | string(50)  | 
+| lastName    | string(50)  | 
 |Date of Birth| Date        | not null
 |hashedPassword|string binary|not null
 |avatar       | string(360) |

@@ -31,6 +31,7 @@
 | price | integer | not null
 | capacity | integer| not null
 |age limit | integer | not null
+|image | text | not null
 
 * An event **hasMany** tickets
 * An event **belongsTo** a user

@@ -63,4 +63,5 @@
 | ----------- | ----------- |------------
 | id   | integer | not null, Primary Key
 | type| string(50) | not null
+| eventId |integer| not null
 * A category **hasMany** events

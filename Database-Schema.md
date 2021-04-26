@@ -11,12 +11,11 @@
 |Date of Birth| Date        | not null
 |hashedPassword|string binary|not null
 |avatar       | string(360) |
-|username|   string(50)  | 
+|username|   string(50)  | not null
 |description| text | 
 
 * A user **hasMany** bookmarks
 * A user **hasMany** tickets
-* A user **hasOne** host
 * A user **hasMany** events
 
 ## Events

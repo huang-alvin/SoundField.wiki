@@ -36,7 +36,7 @@
 * An event **hasMany** tickets
 * An event **belongsTo** a user
 * An event **belongsTo** a category
-* An event **belongsTo** a bookmark
+* An event **hasMany** bookmarks
 
 ## Tickets
 | column name | Data Type   | constraints
@@ -56,7 +56,7 @@
 |eventId | integer | not null
 
 * A bookmark **belongsTo** a user
-* A bookmark **hasOne** event
+* A bookmark **belongsTo** an event
 
 ## Categories
 | column name | Data Type   | constraints

@@ -32,7 +32,7 @@
 | price | integer | not null
 | capacity | integer| not null
 |age limit | integer | not null
-* An event **belongsTo** a host
+
 * An event **hasMany** tickets
 * An event **belongsTo** a user
 * An event **belongsTo** a category

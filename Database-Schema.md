@@ -22,7 +22,7 @@
 | column name | Data Type   | constraints
 | ----------- | ----------- |------------
 | id          |    integer         | not null, Primary Key
-| hostId            |      integer       | not null
+| userId            |      integer       | not null
 | categoryId   | integer    | not null
 |title  |  string(100) | not null
 |description| text | not null

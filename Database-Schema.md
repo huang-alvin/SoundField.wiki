@@ -23,7 +23,6 @@
 | ----------- | ----------- |------------
 | id          |    integer         | not null, Primary Key
 | userId            |      integer       | not null
-| categoryId   | integer    | not null
 |title  |  string(100) | not null
 |description| text | not null
 |start date | date | not null

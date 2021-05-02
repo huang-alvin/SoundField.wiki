@@ -9,7 +9,7 @@
 * Logged-in Users can bookmark events to look at later
 * Logged-in Users can add/remove their bookmarks
 ## 4. Registration/ Tickets
-* Logged-in Users can purchase tickets if they meet the age limit
+* Logged-in Users can purchase tickets 
 * Logged-in Users can view their tickets
 # Bonus Features
 ## Search 

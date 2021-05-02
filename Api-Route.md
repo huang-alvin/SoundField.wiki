@@ -6,7 +6,7 @@
 ## Events
 * GET /:userId
 * DELETE /:userId
-* POST /filter (This route is for the filter search)
+* POST /filter 
 ## Tickets
 * GET /:userId
 * POST /:userId

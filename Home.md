@@ -7,8 +7,6 @@ List of features for a minimum viable product
 ## [Database Schema](https://github.com/huang-alvin/SoundField/wiki/Database-Schema)
 PostgreSQL database schema
 
-## API Routes
+## [Routes](https://github.com/huang-alvin/SoundField/wiki/Routes)
 API Routes that manage user requests and dynamically update the page.
 
-## Frontend Routes
-Frontend routes that the user can access and use.

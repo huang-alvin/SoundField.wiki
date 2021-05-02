@@ -16,7 +16,7 @@
 * Users can search for music shows by tags 
 * Users can search for music shows by geographical location
 ## Hosts
-* Logged-in Users can create a Host
+* Logged-in Users can create a music event
 * Host Page: displays information on host and all of their events
    - Hosts can add/remove events
    - Logged-in Users can _follow_ hosts for notifications

@@ -10,3 +10,6 @@ PostgreSQL database schema
 ## [Routes](https://github.com/huang-alvin/SoundField/wiki/Routes)
 API Routes that manage user requests and dynamically update the page.
 
+## [Components](https://github.com/huang-alvin/SoundField/wiki/Components)
+React components used throughout the web app.
+
